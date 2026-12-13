@@ -1,6 +1,9 @@
 <div align="center">
   <img align="right" width="140" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif" alt="Pixel animation of Kyubey">
-  <img width="72%" src="https://readme-typing-svg.demolab.com/?font=Inconsolata&amp;weight=700&amp;size=42&amp;duration=1900&amp;pause=3600&amp;color=2463A6&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=84&amp;lines=Hi%2C+I%27m+Caviarofficial." alt="Hi, I'm Caviarofficial.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Inconsolata&amp;weight=700&amp;size=42&amp;duration=1900&amp;pause=3600&amp;color=79C0FF&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=84&amp;lines=Hi%2C+I%27m+Caviarofficial.">
+    <img width="72%" src="https://readme-typing-svg.demolab.com/?font=Inconsolata&amp;weight=700&amp;size=42&amp;duration=1900&amp;pause=3600&amp;color=2463A6&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=84&amp;lines=Hi%2C+I%27m+Caviarofficial." alt="Hi, I'm Caviarofficial.">
+  </picture>
   <p><strong>Robotics Engineering · Embodied AI</strong></p>
   <p><a href="#recent-projects">Projects</a> · <a href="#research-interests">Research</a> · <a href="#skills">Skills</a> · <a href="https://github.com/Caviarofficial?tab=repositories">Repositories</a> · <a href="mailto:caviarhazel@gmail.com">Email</a></p>
 </div>
@@ -45,9 +48,18 @@
 ## GitHub Activity
 
 <p align="center">
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Caviarofficial&amp;theme=github" alt="GitHub statistics for Caviarofficial">
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Caviarofficial&amp;theme=github" alt="Top languages by repository">
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Caviarofficial&amp;theme=github&amp;utcOffset=8" alt="Contribution activity by hour in UTC+8">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9">
+    <img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Caviarofficial&amp;theme=github" alt="GitHub statistics for Caviarofficial">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9">
+    <img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Caviarofficial&amp;theme=github" alt="Top languages by repository">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9&amp;utcOffset=8">
+    <img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Caviarofficial&amp;theme=github&amp;utcOffset=8" alt="Contribution activity by hour in UTC+8">
+  </picture>
 </p>
 
 ## Open Source & Releases
