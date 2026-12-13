@@ -21,6 +21,18 @@
 🦾 Physics simulation for embodied AI.  
 👁️ Applications of multimodal large language models.
 
+## Skills
+
+<p align="center">
+  <img width="48%" src="assets/languages.png" alt="Languages · Python · C/C++">
+  <img width="48%" src="assets/ml-rl.png" alt="Machine Learning &amp; RL · PyTorch · MuJoCo · Gymnasium">
+</p>
+
+<p align="center">
+  <img width="48%" src="assets/robotics.png" alt="Robotics · ROS · Embedded systems (STM32, ESP32)">
+  <img width="48%" src="assets/tools.png" alt="Tools · Git · Linux · LaTeX">
+</p>
+
 ## Recent Projects
 
 <p align="center">
@@ -32,13 +44,6 @@
   <a href="https://github.com/Caviarofficial/minimind-moe-reproduction"><img width="48%" src="assets/minimind.png" alt="MiniMind-MoE Reproduction · Reproducing a four-stage MoE training pipeline and exploring catastrophic forgetting."></a>
   <a href="https://github.com/Caviarofficial/tiros"><img width="48%" src="assets/tiros.png" alt="Tiros · An AI-assisted way for students to find collaborators in their communities."></a>
 </p>
-
-## Skills
-
-- 💻 **Languages** · Python, C/C++
-- 🧠 **Machine Learning & RL** · PyTorch, MuJoCo, Gymnasium
-- 🤖 **Robotics** · ROS, embedded systems (STM32, ESP32)
-- 🛠️ **Tools** · Git, Linux, LaTeX
 
 ## GitHub Activity
 
