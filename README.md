@@ -1,0 +1,92 @@
+<div align="center">
+  <img align="right" width="140" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif" alt="Pixel animation of Kyubey">
+  <img width="72%" src="https://readme-typing-svg.demolab.com/?font=Inconsolata&amp;weight=700&amp;size=42&amp;duration=1900&amp;pause=3600&amp;color=2463A6&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=84&amp;lines=Hi%2C+I%27m+Caviarofficial." alt="Hi, I'm Caviarofficial.">
+  <p><strong>Robotics Engineering · Embodied AI</strong></p>
+  <p><a href="#recent-projects">Projects</a> · <a href="#research-interests">Research</a> · <a href="#skills">Skills</a> · <a href="https://github.com/Caviarofficial?tab=repositories">Repositories</a> · <a href="mailto:caviarhazel@gmail.com">Email</a></p>
+</div>
+
+## About Me
+
+🎓 Robotics Engineering undergraduate at Huazhong University of Science and Technology (HUST), Class of 2029.  
+🤖 Vice President and Standing Committee Member of HUST AI Builders.
+
+## Research Interests
+
+🤖 Embodied AI, with a focus on agents that operate robots (robot-use agents).  
+🧠 Post-training for embodied foundation models.  
+🧪 Benchmarks and evaluation for embodied AI systems.  
+🦾 Physics simulation for embodied AI.  
+👁️ Applications of multimodal large language models.
+
+## Recent Projects
+
+<p align="center">
+  <a href="https://github.com/Caviarofficial/pyrua-libero-pro2-reproduction"><img width="48%" src="assets/pyrua.png" alt="PyRUA-Lean × LIBERO-Pro2.0 · Reproduction and evaluation of a frozen robot policy across benchmark variants."></a>
+  <a href="https://github.com/Caviarofficial/HSG-Nav"><img width="48%" src="assets/hsg-nav.png" alt="HSG-Nav · Rescan-and-displace recovery for object-goal navigation in cluttered scenes."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Caviarofficial/minimind-moe-reproduction"><img width="48%" src="assets/minimind.png" alt="MiniMind-MoE Reproduction · Reproducing a four-stage MoE training pipeline and exploring catastrophic forgetting."></a>
+  <a href="https://github.com/Caviarofficial/tiros"><img width="48%" src="assets/tiros.png" alt="Tiros · An AI-assisted way for students to find collaborators in their communities."></a>
+</p>
+
+## Skills
+
+<p align="center">
+  <img width="48%" src="assets/languages.png" alt="Languages · Python · C/C++">
+  <img width="48%" src="assets/ml-rl.png" alt="Machine Learning &amp; RL · PyTorch · MuJoCo · Gymnasium">
+</p>
+
+<p align="center">
+  <img width="48%" src="assets/robotics.png" alt="Robotics · ROS · Embedded systems (STM32, ESP32)">
+  <img width="48%" src="assets/tools.png" alt="Tools · Git · Linux · LaTeX">
+</p>
+
+## GitHub Activity
+
+<p align="center">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Caviarofficial&amp;theme=github" alt="GitHub statistics for Caviarofficial">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Caviarofficial&amp;theme=github" alt="Top languages by repository">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Caviarofficial&amp;theme=github&amp;utcOffset=8" alt="Contribution activity by hour in UTC+8">
+</p>
+
+## Open Source & Releases
+
+🐙 [Public repositories](https://github.com/Caviarofficial?tab=repositories)  
+📦 [PyRUA-Lean × LIBERO-Pro2.0 evaluation artifacts](https://github.com/Caviarofficial/pyrua-libero-pro2-reproduction)  
+🧭 [HSG-Nav reference implementation](https://github.com/Caviarofficial/HSG-Nav)
+
+## Writing, Notes & Talks
+
+📝 [VLFM × AutoDL field notes](https://github.com/Caviarofficial/vlfm-autodl-skill) · Practical notes on running vision-language navigation experiments on remote GPUs.  
+🎙️ Talks and slides · To be added.
+
+## Current Focus
+
+🧪 Working on the PyRUA-Lean evaluation on LIBERO-Pro2.0.  
+🔧 Exploring embodied model post-training and physics-based simulation.
+
+## Anime & Interests
+
+<p align="center">
+  <img width="48%" src="assets/watching.png" alt="Currently Watching · To be added.">
+  <img width="48%" src="assets/watchlist.png" alt="Watchlist · To be added.">
+</p>
+
+<p align="center">
+  <img width="48%" src="assets/favorites.png" alt="Favorite Anime · To be added.">
+  <img width="48%" src="assets/archive.png" alt="Anime Profile · To be added.">
+</p>
+
+## Experience, Honors & Community
+
+🏫 **Huazhong University of Science and Technology** · Robotics Engineering, Class of 2029.  
+🤝 **HUST AI Builders** · Vice President and Standing Committee Member.  
+🏅 Honors and certifications · To be added.
+
+## How to Reach Me
+
+📫 **Email** · [caviarhazel@gmail.com](mailto:caviarhazel@gmail.com)  
+🐙 **GitHub** · [@Caviarofficial](https://github.com/Caviarofficial)
+
+<sub>Kyubey pixel animation from <a href="https://github.com/innng/innng">innng's profile README</a>. Layout references from <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">Awesome GitHub Profile README</a>.</sub>
