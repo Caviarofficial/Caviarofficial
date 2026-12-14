@@ -29,48 +29,61 @@
 
 ## Recent Projects
 
+<!-- GitHub theme link fragments select the palette. Picture sources control mobile width. -->
 <p align="center">
-  <a href="https://github.com/Caviarofficial/SafeHRL-Nav"><picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/safehrl-nav-dark.png">
+  <a href="https://github.com/Caviarofficial/SafeHRL-Nav#gh-light-mode-only"><picture>
     <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/safehrl-nav.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/safehrl-nav-dark.png">
     <img width="48%" src="assets/safehrl-nav.png" alt="SafeHRL-Nav · Hierarchical reinforcement learning and predictive safety filtering for dynamic robot navigation">
   </picture></a>
-  <a href="https://github.com/Caviarofficial/robot-eval-inspector"><picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/robot-eval-inspector-dark.png">
+  <a href="https://github.com/Caviarofficial/SafeHRL-Nav#gh-dark-mode-only"><picture>
+    <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/safehrl-nav-dark.png">
+    <img width="48%" src="assets/safehrl-nav-dark.png" alt="SafeHRL-Nav · Hierarchical reinforcement learning and predictive safety filtering for dynamic robot navigation">
+  </picture></a>
+  <a href="https://github.com/Caviarofficial/robot-eval-inspector#gh-light-mode-only"><picture>
     <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/robot-eval-inspector.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/robot-eval-inspector-dark.png">
     <img width="48%" src="assets/robot-eval-inspector.png" alt="Robot Eval Inspector · Offline episode audit, matched comparisons and failure logs">
   </picture></a>
+  <a href="https://github.com/Caviarofficial/robot-eval-inspector#gh-dark-mode-only"><picture>
+    <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/robot-eval-inspector-dark.png">
+    <img width="48%" src="assets/robot-eval-inspector-dark.png" alt="Robot Eval Inspector · Offline episode audit, matched comparisons and failure logs">
+  </picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Caviarofficial/mujoco-reach-robustness"><picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/mujoco-reach-robustness-dark.png">
+  <a href="https://github.com/Caviarofficial/mujoco-reach-robustness#gh-light-mode-only"><picture>
     <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/mujoco-reach-robustness.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/mujoco-reach-robustness-dark.png">
     <img width="48%" src="assets/mujoco-reach-robustness.png" alt="MuJoCo Reach Robustness · 300 paired CPU FetchReach runs">
   </picture></a>
-  <a href="https://github.com/Caviarofficial/HSG-Nav"><picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/hsg-nav-dark.png">
+  <a href="https://github.com/Caviarofficial/mujoco-reach-robustness#gh-dark-mode-only"><picture>
+    <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/mujoco-reach-robustness-dark.png">
+    <img width="48%" src="assets/mujoco-reach-robustness-dark.png" alt="MuJoCo Reach Robustness · 300 paired CPU FetchReach runs">
+  </picture></a>
+  <a href="https://github.com/Caviarofficial/HSG-Nav#gh-light-mode-only"><picture>
     <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/hsg-nav.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/hsg-nav-dark.png">
     <img width="48%" src="assets/hsg-nav.png" alt="HSG-Nav · Rescan-and-displace recovery for object-goal navigation in cluttered scenes.">
+  </picture></a>
+  <a href="https://github.com/Caviarofficial/HSG-Nav#gh-dark-mode-only"><picture>
+    <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/hsg-nav-dark.png">
+    <img width="48%" src="assets/hsg-nav-dark.png" alt="HSG-Nav · Rescan-and-displace recovery for object-goal navigation in cluttered scenes.">
   </picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Caviarofficial/minimind-moe-reproduction"><picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/minimind-dark.png">
+  <a href="https://github.com/Caviarofficial/minimind-moe-reproduction#gh-light-mode-only"><picture>
     <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/minimind.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/minimind-dark.png">
     <img width="48%" src="assets/minimind.png" alt="MiniMind-MoE Reproduction · Reproducing a four-stage MoE training pipeline and exploring catastrophic forgetting.">
   </picture></a>
-  <a href="https://github.com/Caviarofficial/tiros"><picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/tiros-dark.png">
+  <a href="https://github.com/Caviarofficial/minimind-moe-reproduction#gh-dark-mode-only"><picture>
+    <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/minimind-dark.png">
+    <img width="48%" src="assets/minimind-dark.png" alt="MiniMind-MoE Reproduction · Reproducing a four-stage MoE training pipeline and exploring catastrophic forgetting.">
+  </picture></a>
+  <a href="https://github.com/Caviarofficial/tiros#gh-light-mode-only"><picture>
     <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/tiros.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/tiros-dark.png">
     <img width="48%" src="assets/tiros.png" alt="Tiros · An AI-assisted way for students to find collaborators in their communities.">
+  </picture></a>
+  <a href="https://github.com/Caviarofficial/tiros#gh-dark-mode-only"><picture>
+    <source media="(max-width: 767px)" width="800" srcset="https://raw.githubusercontent.com/Caviarofficial/Caviarofficial/main/assets/tiros-dark.png">
+    <img width="48%" src="assets/tiros-dark.png" alt="Tiros · An AI-assisted way for students to find collaborators in their communities.">
   </picture></a>
 </p>
 
