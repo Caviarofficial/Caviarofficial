@@ -97,6 +97,7 @@
 ## Experience, Honors & Community
 
 🏫 **Huazhong University of Science and Technology** · Robotics Engineering, Class of 2029.  
+🎓 **Liuzhou Senior High School, Guangxi** · Class of 2025.  
 🤝 **HUST AI Builders** · Vice President and Standing Committee Member.
 
 ## How to Reach Me
