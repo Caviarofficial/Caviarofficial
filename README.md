@@ -36,6 +36,13 @@
 ## Recent Projects
 
 <p align="center">
+  <a href="https://github.com/Caviarofficial/robot-eval-inspector"><img width="48%" src="assets/robot-eval-inspector.png" alt="Robot Eval Inspector · Offline episode audit, matched comparisons and failure logs"></a>
+  <a href="https://github.com/Caviarofficial/mujoco-reach-robustness"><img width="48%" src="assets/mujoco-reach-robustness.png" alt="MuJoCo Reach Robustness · 300 paired CPU FetchReach runs"></a>
+</p>
+
+[Report screenshot](https://github.com/Caviarofficial/robot-eval-inspector/blob/main/docs/report.png) · [Inspector demo command](https://github.com/Caviarofficial/robot-eval-inspector#try-it) · [Reach results and replays](https://github.com/Caviarofficial/mujoco-reach-robustness#replays)
+
+<p align="center">
   <a href="https://github.com/Caviarofficial/pyrua-libero-pro2-reproduction"><img width="48%" src="assets/pyrua.png" alt="PyRUA-Lean × LIBERO-Pro2.0 · Reproduction and evaluation of a frozen robot policy across benchmark variants."></a>
   <a href="https://github.com/Caviarofficial/HSG-Nav"><img width="48%" src="assets/hsg-nav.png" alt="HSG-Nav · Rescan-and-displace recovery for object-goal navigation in cluttered scenes."></a>
 </p>
