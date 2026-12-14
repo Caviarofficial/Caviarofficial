@@ -46,10 +46,10 @@
 
 ## Skills
 
-- 💻 **Languages** · Python, C/C++
-- 🧠 **Machine Learning & RL** · PyTorch, MuJoCo, Gymnasium
-- 🤖 **Robotics** · ROS, embedded systems (STM32, ESP32)
-- 🛠️ **Tools** · Git, Linux, LaTeX
+💻 **Languages** · Python, C/C++  
+🧠 **Machine Learning & RL** · PyTorch, MuJoCo, Gymnasium  
+🤖 **Robotics** · ROS, embedded systems (STM32, ESP32)  
+🛠️ **Tools** · Git, Linux, LaTeX
 
 ## GitHub Activity
 
