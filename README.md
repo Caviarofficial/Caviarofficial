@@ -97,18 +97,12 @@
 ## GitHub Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9">
-    <img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Caviarofficial&amp;theme=github" alt="GitHub statistics for Caviarofficial">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9">
-    <img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Caviarofficial&amp;theme=github" alt="Top languages by repository">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9&amp;utcOffset=8">
-    <img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Caviarofficial&amp;theme=github&amp;utcOffset=8" alt="Contribution activity by hour in UTC+8">
-  </picture>
+  <a href="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Caviarofficial&amp;theme=github#gh-light-mode-only"><img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Caviarofficial&amp;theme=github" alt="GitHub statistics for Caviarofficial"></a>
+  <a href="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9#gh-dark-mode-only"><img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9" alt="GitHub statistics for Caviarofficial"></a>
+  <a href="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Caviarofficial&amp;theme=github#gh-light-mode-only"><img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Caviarofficial&amp;theme=github" alt="Top languages by repository"></a>
+  <a href="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9#gh-dark-mode-only"><img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9" alt="Top languages by repository"></a>
+  <a href="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Caviarofficial&amp;theme=github&amp;utcOffset=8#gh-light-mode-only"><img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Caviarofficial&amp;theme=github&amp;utcOffset=8" alt="Contribution activity by hour in UTC+8"></a>
+  <a href="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9&amp;utcOffset=8#gh-dark-mode-only"><img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Caviarofficial&amp;theme=github_dark&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=79c0ff&amp;text_color=c9d1d9&amp;utcOffset=8" alt="Contribution activity by hour in UTC+8"></a>
 </p>
 
 ## Open Source & Releases
