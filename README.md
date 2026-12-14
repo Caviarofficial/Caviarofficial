@@ -71,6 +71,8 @@
 
 ## Open Source & Releases
 
+🔬 [Independent reproduction · LIBERO-Pro2.0 issue #3](https://github.com/LIBERO-Pro-Team/LIBERO-Pro2.0/issues/3#issuecomment-7685114557)  
+📦 [Robot Eval Inspector v0.1.0](https://github.com/Caviarofficial/robot-eval-inspector/releases/tag/v0.1.0) · [MuJoCo Reach Robustness Demo v0.1.0](https://github.com/Caviarofficial/mujoco-reach-robustness/releases/tag/v0.1.0)  
 🐙 [Public repositories](https://github.com/Caviarofficial?tab=repositories)  
 📦 [PyRUA-Lean × LIBERO-Pro2.0 evaluation artifacts](https://github.com/Caviarofficial/pyrua-libero-pro2-reproduction)  
 🧭 [HSG-Nav reference implementation](https://github.com/Caviarofficial/HSG-Nav)
