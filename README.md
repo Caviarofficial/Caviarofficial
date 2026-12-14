@@ -69,6 +69,9 @@
 
 ## Open Source & Releases
 
+🛠️ [Open PR · PyRUA-Lean bundled episode comparison](https://github.com/DAGroup-PKU/PyRUA-Lean/pull/18)  
+🔬 [Independent reproduction · RoboTwin click_bell scoring](https://github.com/RoboTwin-Platform/RoboTwin/issues/577#issuecomment-7685600023)  
+🧪 [Independent CPU verification · LeRobot evaluation provenance](https://github.com/huggingface/lerobot/issues/4617#issuecomment-7685493055)  
 🔬 [Independent reproduction · LIBERO-Pro2.0 issue #3](https://github.com/LIBERO-Pro-Team/LIBERO-Pro2.0/issues/3#issuecomment-7685114557)  
 📦 [Robot Eval Inspector v0.1.0](https://github.com/Caviarofficial/robot-eval-inspector/releases/tag/v0.1.0) · [MuJoCo Reach Robustness Demo v0.1.0](https://github.com/Caviarofficial/mujoco-reach-robustness/releases/tag/v0.1.0)  
 🐙 [Public repositories](https://github.com/Caviarofficial?tab=repositories)  
