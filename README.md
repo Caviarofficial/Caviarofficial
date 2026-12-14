@@ -36,12 +36,12 @@
 ## Recent Projects
 
 <p align="center">
+  <a href="https://github.com/Caviarofficial/SafeHRL-Nav"><img width="48%" src="assets/safehrl-nav.png" alt="SafeHRL-Nav · Hierarchical reinforcement learning and predictive safety filtering for dynamic robot navigation"></a>
   <a href="https://github.com/Caviarofficial/robot-eval-inspector"><img width="48%" src="assets/robot-eval-inspector.png" alt="Robot Eval Inspector · Offline episode audit, matched comparisons and failure logs"></a>
-  <a href="https://github.com/Caviarofficial/mujoco-reach-robustness"><img width="48%" src="assets/mujoco-reach-robustness.png" alt="MuJoCo Reach Robustness · 300 paired CPU FetchReach runs"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Caviarofficial/pyrua-libero-pro2-reproduction"><img width="48%" src="assets/pyrua.png" alt="PyRUA-Lean × LIBERO-Pro2.0 · Reproduction and evaluation of a frozen robot policy across benchmark variants."></a>
+  <a href="https://github.com/Caviarofficial/mujoco-reach-robustness"><img width="48%" src="assets/mujoco-reach-robustness.png" alt="MuJoCo Reach Robustness · 300 paired CPU FetchReach runs"></a>
   <a href="https://github.com/Caviarofficial/HSG-Nav"><img width="48%" src="assets/hsg-nav.png" alt="HSG-Nav · Rescan-and-displace recovery for object-goal navigation in cluttered scenes."></a>
 </p>
 
@@ -75,7 +75,6 @@
 🔬 [Independent reproduction · LIBERO-Pro2.0 issue #3](https://github.com/LIBERO-Pro-Team/LIBERO-Pro2.0/issues/3#issuecomment-7685114557)  
 📦 [Robot Eval Inspector v0.1.0](https://github.com/Caviarofficial/robot-eval-inspector/releases/tag/v0.1.0) · [MuJoCo Reach Robustness Demo v0.1.0](https://github.com/Caviarofficial/mujoco-reach-robustness/releases/tag/v0.1.0)  
 🐙 [Public repositories](https://github.com/Caviarofficial?tab=repositories)  
-📦 [PyRUA-Lean × LIBERO-Pro2.0 evaluation artifacts](https://github.com/Caviarofficial/pyrua-libero-pro2-reproduction)  
 🧭 [HSG-Nav reference implementation](https://github.com/Caviarofficial/HSG-Nav)
 
 ## Writing, Notes & Talks
@@ -85,7 +84,6 @@
 
 ## Current Focus
 
-🧪 Working on the PyRUA-Lean evaluation on LIBERO-Pro2.0.  
 🔧 Exploring embodied model post-training and physics-based simulation.
 
 ## Experience, Honors & Community
