@@ -86,7 +86,9 @@
 ## Writing, Notes & Talks
 
 📝 [AutoDL Remote Access Skill](https://github.com/Caviarofficial/autodl-remote-skill) · A practical guide to SSH, VS Code Remote - SSH, file transfer, tunnels, and remote jobs on AutoDL.  
-🎙️ Talks and slides · To be added.
+🤖 [Evaluating Robot-Use Agents](notes/embodied-ai-evaluation.md#evaluating-robot-use-agents) · Feedback-driven execution, episode traces, and format-independent comparisons.  
+🧪 [Reproducible Robustness Benchmarks](notes/embodied-ai-evaluation.md#reproducible-robustness-benchmarks) · Matched runs, simulator state, and what final success rates can miss.  
+🔍 [Verifying Success Criteria](notes/embodied-ai-evaluation.md#verifying-success-criteria) · Testing a benchmark judge with matched expert runs and near misses.
 
 ## Current Focus
 
