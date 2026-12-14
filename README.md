@@ -78,18 +78,6 @@
 🧪 Working on the PyRUA-Lean evaluation on LIBERO-Pro2.0.  
 🔧 Exploring embodied model post-training and physics-based simulation.
 
-## Anime & Interests
-
-<p align="center">
-  <img width="48%" src="assets/watching.png" alt="Currently Watching · To be added.">
-  <img width="48%" src="assets/watchlist.png" alt="Watchlist · To be added.">
-</p>
-
-<p align="center">
-  <img width="48%" src="assets/favorites.png" alt="Favorite Anime · To be added.">
-  <img width="48%" src="assets/archive.png" alt="Anime Profile · To be added.">
-</p>
-
 ## Experience, Honors & Community
 
 🏫 **Huazhong University of Science and Technology** · Robotics Engineering, Class of 2029.  
