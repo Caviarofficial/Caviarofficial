@@ -70,7 +70,7 @@
 
 ## Writing, Notes & Talks
 
-📝 [VLFM × AutoDL field notes](https://github.com/Caviarofficial/vlfm-autodl-skill) · Practical notes on running vision-language navigation experiments on remote GPUs.  
+📝 [AutoDL Remote Access Skill](https://github.com/Caviarofficial/autodl-remote-skill) · A practical guide to SSH, VS Code Remote - SSH, file transfer, tunnels, and remote jobs on AutoDL.  
 🎙️ Talks and slides · To be added.
 
 ## Current Focus
