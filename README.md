@@ -21,6 +21,12 @@
 🦾 Physics simulation for embodied AI.  
 👁️ Applications of multimodal large language models.
 
+## Research Publications
+
+📄 **SafeHRL-Nav: Safety-Aware Hierarchical Reinforcement Learning with Predictive Safety Filtering for Dynamic Navigation**  
+🏛️ [23rd Pacific Rim International Conference on Artificial Intelligence (PRICAI 2026)](https://2026.pricai.org/)  
+✅ **Accepted** · ✍️ **Yuqiang Wu (First Author)**
+
 ## Skills
 
 <p align="center">
