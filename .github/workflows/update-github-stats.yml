@@ -23,6 +23,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PRIVATE_PR_COUNT: ${{ secrets.PROFILE_PRIVATE_PR_COUNT }}
+          PRIVATE_PR_TOKEN: ${{ secrets.PROFILE_PRIVATE_PR_TOKEN }}
       - name: Publish changed cards
         run: |
           if git diff --quiet -- assets/github-stats-light.svg assets/github-stats-dark.svg; then
