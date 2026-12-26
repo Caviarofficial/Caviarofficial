@@ -22,6 +22,7 @@ jobs:
         run: python3 scripts/update-github-stats.py
         env:
           GH_TOKEN: ${{ github.token }}
+          PRIVATE_PR_COUNT: ${{ secrets.PROFILE_PRIVATE_PR_COUNT }}
       - name: Publish changed cards
         run: |
           if git diff --quiet -- assets/github-stats-light.svg assets/github-stats-dark.svg; then

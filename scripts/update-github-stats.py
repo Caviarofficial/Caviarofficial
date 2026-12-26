@@ -1,6 +1,7 @@
 """Render the profile's two GitHub stats cards from GitHub's API."""
 from datetime import datetime, timezone
 import json
+import os
 from pathlib import Path
 import subprocess
 import xml.etree.ElementTree as ET
@@ -78,7 +79,7 @@ def counts():
     return {
         "Total Stars:": count_stars(),
         "Total Commits:": count_commits(user["contributionsCollection"]["contributionYears"]),
-        "Total PRs:": user["pullRequests"]["totalCount"],
+        "Total PRs:": user["pullRequests"]["totalCount"] + int(os.environ.get("PRIVATE_PR_COUNT") or "0"),
         "Total Issues:": user["issues"]["totalCount"],
         "Contributed to:": user["repositoriesContributedTo"]["totalCount"],
     }
