@@ -107,6 +107,11 @@
 
 ## Open Source & Releases
 
+🛠️ [Open PR · HexaShell mixed-split RoboCasa scoring fix and regression test](https://github.com/HexaFuture/HexaShell/pull/11)  
+🐛 [Bug report · HexaShell drops episodes when RoboCasa splits share a task and seed](https://github.com/HexaFuture/HexaShell/issues/9)  
+🐛 [Bug report · HexaShell skips retries after simulator verdict timeouts](https://github.com/HexaFuture/HexaShell/issues/10)  
+🔬 [Independent simulator validation · RoboCasa StackCans scoring across 100 resets](https://github.com/robocasa/robocasa/pull/249#issuecomment-8083594224)  
+🧪 [Independent runtime verification · OpenVLA LIBERO fixture positions after reset](https://github.com/openvla/openvla/issues/342#issuecomment-8083594138)  
 🛠️ [Merged PR · PyRUA-Lean bundled episode comparison](https://github.com/DAGroup-PKU/PyRUA-Lean/pull/18)  
 🐛 [Bug report · PyRUA-Lean pairs episodes with unknown seeds](https://github.com/DAGroup-PKU/PyRUA-Lean/issues/29)  
 🔬 [Independent reproduction · RoboTwin click_bell scoring](https://github.com/RoboTwin-Platform/RoboTwin/issues/577#issuecomment-7685600023)  
